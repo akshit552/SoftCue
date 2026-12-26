@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SoftCue" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/softcue_amber</item>
+        <item name="colorOnPrimary">@color/softcue_amber_dark</item>
+        <item name="colorSecondary">@color/softcue_sage</item>
+        <item name="colorOnSecondary">@color/softcue_amber_dark</item>
+        <item name="android:colorBackground">@color/softcue_bg</item>
+        <item name="colorSurface">@color/softcue_surface</item>
+        <item name="colorSurfaceContainer">@color/softcue_surface</item>
+        <item name="colorOnSurface">@color/softcue_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/softcue_text_muted</item>
+        <item name="colorOutline">@color/softcue_outline</item>
+        <item name="android:statusBarColor">@color/softcue_bg</item>
+        <item name="android:navigationBarColor">@color/softcue_surface</item>
+    </style>
+</resources>

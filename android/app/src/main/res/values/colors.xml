@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="softcue_bg">#0D1222</color>
+    <color name="softcue_surface">#12182B</color>
+    <color name="softcue_surface_alt">#19223B</color>
+    <color name="softcue_outline">#2E3C60</color>
+    <color name="softcue_text_primary">#EDF1FB</color>
+    <color name="softcue_text_muted">#A9B5CC</color>
+    <color name="softcue_amber">#F5A65B</color>
+    <color name="softcue_amber_dark">#12182B</color>
+    <color name="softcue_sage">#7AD8B6</color>
+    <color name="softcue_sage_bg">#193A34</color>
+    <color name="softcue_indigo">#8FA8FF</color>
+    <color name="softcue_danger">#EF6B73</color>
+</resources>

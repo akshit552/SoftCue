@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gentle chime wave -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,28 C44,20 64,20 74,28"
+        android:strokeWidth="3.2"
+        android:strokeColor="#B89B72"
+        android:strokeLineCap="round" />
+    <!-- Curved desk lamp arm & shade -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M35,66 C28,50 35,34 52,34 C59,34 62,38 62,42"
+        android:strokeWidth="4.4"
+        android:strokeColor="#F5A65B"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFD29D"
+        android:pathData="M50,49 C50,41 56,37 63,37 C70,37 76,41 76,49 Z" />
+    <!-- Warm lamp cone glow -->
+    <path
+        android:fillAlpha="0.28"
+        android:fillColor="#FFD29D"
+        android:pathData="M54,49 L72,49 L81,69 L45,69 Z" />
+    <!-- Sage-mint open book -->
+    <path
+        android:fillColor="#7AD8B6"
+        android:pathData="M24,69 C34,66 46,68 54,74 C62,68 74,66 84,69 C86,70 86,73 83,74 C73,72 62,74 56,79 L52,79 C46,74 35,72 25,74 C22,73 22,70 24,69 Z" />
+</vector>

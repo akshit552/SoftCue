@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SoftCue</string>
+    <string name="privacy_badge">100% On-Device · No Cloud</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_history">History</string>
+    <string name="default_goal_hint">What are you studying? (e.g., Linear Algebra Ch. 4)</string>
+</resources>
